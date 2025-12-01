@@ -30,7 +30,6 @@ public class TrainingSession {
     private String topic;
 
     @NotBlank(message = "Description cannot be empty")
-    @Column(columnDefinition = "TEXT")
     private String description;
 
     @NotBlank(message = "Level cannot be empty")

@@ -18,14 +18,18 @@ public class Tournament {
 
     @Id @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Integer id;
+
     @NotBlank(message = "Tournament name cannot be empty")
     private String name;
+
     @NotBlank(message = "Type cannot be empty")
     @Pattern(regexp = "^(BLITZ|RAPID|BULLET)$",message = "type must be BLITZ, RAPID or BULLET")
     private String type;
+
     @NotNull(message = "Date cannot be empty")
     @JsonFormat(pattern = "yyyy-MM-dd")
     private LocalDate date;
+
     @NotNull(message = "Max players cannot be null")
     @Min(value = 2, message = "Minimum 2 players required")
     private Integer maxPlayers;

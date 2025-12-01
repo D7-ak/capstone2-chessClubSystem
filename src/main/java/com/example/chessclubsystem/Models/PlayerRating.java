@@ -18,7 +18,5 @@ public class PlayerRating {
 
     @NotNull(message = "User ID cannot be null")
     private Integer userId;
-
-    @Min(value = 100, message = "rating must be at least 100")
     private Integer Rating;
 }
